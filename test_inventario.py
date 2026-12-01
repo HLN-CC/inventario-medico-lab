@@ -1,4 +1,5 @@
 ﻿import pytest
+
 from inventario import actualizar_existencia
 
 
